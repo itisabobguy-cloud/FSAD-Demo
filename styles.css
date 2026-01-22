@@ -1,0 +1,118 @@
+/* Polished styles for the browser terminal demo */
+:root{
+  --bg-0:#061016; --bg-1:#071019; --panel:#071018; --panel-2:#08131a;
+  --accent:#21d07a; --muted:#8b98a5; --glass: rgba(255,255,255,0.03);
+  --glass-2: rgba(255,255,255,0.02);
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter, 'Fira Code', ui-monospace, SFMono-Regular, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:#fff9d6; color:#081014} 
+/* subtle page grain */
+body::after{content:'';position:fixed;inset:0;background-image:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0));pointer-events:none} 
+.wrap{max-width:1100px;margin:28px auto;padding:20px}
+.window{background:linear-gradient(180deg,#071018,#041016);border-radius:14px;box-shadow:0 18px 50px rgba(2,6,8,.6);overflow:hidden;border:1px solid rgba(255,255,255,.02)}
+.chrome{display:flex;align-items:center;padding:18px 20px;background:#4e9338;background-image:linear-gradient(180deg,#5aa247,#3f7a2f);color:#ffffff}
+.dots{display:flex;gap:10px;margin-right:12px;opacity:0.9}
+.dot{width:12px;height:12px;border-radius:50%}
+.d1{background:#ff5f56}
+.d2{background:#ffbd2e}
+.d3{background:#27c93f}
+.title{color:#ffffff;font-size:18px;font-weight:700;letter-spacing:.4px}
+.controls{display:flex;gap:8px;margin-left:auto}
+.btn{background:transparent;color:rgba(255,255,255,0.9);border:1px solid rgba(255,255,255,0.08);padding:8px 12px;border-radius:8px;cursor:pointer;font-size:13px;transition:all .14s ease}
+.btn:hover{transform:translateY(-2px);background:rgba(255,255,255,0.04)}
+
+/* Card-style app */
+.app-card{max-width:920px;margin:36px auto;background:#ffffff;border-radius:10px;padding:28px;box-shadow:0 14px 40px rgba(22,28,25,0.06);border:1px solid rgba(7,12,9,0.06);color:#081014}
+.card-header{margin-bottom:18px;text-align:left}
+.card-title{margin:0;color:#1b2b20;font-size:28px;font-weight:700}
+.card-sub{color:#556662;font-size:14px;margin-top:6px;font-style:italic}
+.card-body{padding:12px 0}
+.message{background:#ffffff;padding:18px;border-radius:8px;color:#081014;margin-bottom:14px;min-height:56px;border:1px solid rgba(8,16,20,0.03)}
+.flow-form{display:block;gap:10px}
+.form-row{display:flex;flex-direction:column;margin-bottom:12px}
+.form-row label{color:#556662;font-size:13px;margin-bottom:6px}
+.form-row input{padding:12px;border-radius:8px;background:#fafafa;border:1px solid rgba(8,16,20,0.06);color:#081014;font-family:'Inter', 'Fira Code', monospace}
+.form-actions{display:flex;gap:8px;align-items:center;margin-top:8px}
+.btn.primary{background:linear-gradient(180deg,#ffd77a,#f3d38a);color:#081014;border:none;padding:10px 14px;border-radius:10px;font-weight:700}
+.btn.primary:hover{filter:brightness(.98)}
+.card-footer{margin-top:18px;color:#556662;font-size:14px}
+
+/* ASCII board style */
+.ascii-box{font-family:'Fira Code', monospace;background:#ffffff;border-left:6px solid #c9a548;padding:14px;border-radius:6px;color:#081014;white-space:pre;overflow:auto;margin:12px 0;font-size:14px}
+
+/* Page layout: center big white card on muted background */
+html,body{height:100%;margin:0;font-family:Inter, 'Fira Code', ui-monospace, SFMono-Regular, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:#f1f1f1; color:#081014}
+body::after{content:'';position:fixed;inset:0;background-image:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0));pointer-events:none}
+
+/* Drawer layout */
+.drawer{display:flex;gap:20px;align-items:flex-start;max-width:1100px;margin:28px auto;padding:18px}
+.drawer-sidebar{width:280px;background:#f7f9f4;border-radius:10px;padding:14px;border:1px solid rgba(8,16,20,0.04)}
+.sidebar-header h2{margin:0;color:#2e5636}
+.sidebar-sub{color:#6b7c74;font-size:13px;margin-top:6px}
+.sidebar-controls{margin-top:12px}
+.search{width:100%;padding:8px;border-radius:8px;border:1px solid rgba(8,16,20,0.06)}
+.side-btns{display:flex;gap:8px;margin-top:8px}
+.art-list{list-style:none;padding:6px;margin:6px 0;max-height:640px;overflow:auto}
+.art-item{padding:0;margin-bottom:6px}
+.art-item .btn-link{display:flex;align-items:center;gap:12px;padding:10px;border-radius:6px;border:none;background:transparent;width:100%;text-align:left;cursor:pointer}
+.art-name{font-weight:700;color:#23492c;font-size:14px}
+.art-item .btn-link:hover{background:#f4fbf6}
+.art-item.active .btn-link{background:#eaf5e6;border-left:4px solid #c9a548}
+
+
+.drawer-main{flex:1;background:#ffffff;border-radius:10px;padding:18px;border:1px solid rgba(8,16,20,0.04)}
+.art-header{display:flex;justify-content:space-between;align-items:center}
+.art-title{font-weight:700;color:#1b2b20}
+.art-actions{display:flex;gap:8px;align-items:center}
+.ascii-box{font-family:'Fira Code', monospace;background:#ffffff;border-left:6px solid #c9a548;padding:14px;border-radius:6px;color:#081014;white-space:pre;overflow:auto;margin-top:16px;font-size:14px}
+
+@media (max-width:900px){.drawer{flex-direction:column}.drawer-sidebar{width:100%}.drawer-main{width:100%}}
+
+/* smaller screen adjustments */
+@media (max-width:760px){.app-card{margin:16px},.card-title{font-size:18px}}
+.content{display:flex;gap:0;align-items:stretch}
+.terminal{flex:1;padding:22px;min-height:420px;background:linear-gradient(180deg,#021214,#04161a);position:relative;overflow:auto}
+.terminal:focus{outline:none}
+.term-output{font-family:'Fira Code', ui-monospace, SFMono-Regular; font-size:15px; line-height:1.5; color:var(--accent); white-space:pre-wrap}
+.term-line{margin:0 0 6px}
+.cursor{display:inline-block;width:9px;height:18px;background:var(--accent);margin-left:6px;animation:blink 1s steps(1) infinite;border-radius:2px}
+@keyframes blink{50%{opacity:0}}
+.input-row{display:flex;gap:12px;margin-top:14px;align-items:center}
+.prompt{color:#9fb6aa;min-width:10ch;font-family:'Fira Code'}
+.term-input{flex:1;background:transparent;border:none;border-bottom:1px dashed rgba(255,255,255,.04);color:#dfffe8;padding:8px;font-family:'Fira Code';font-size:14px;outline:none}
+.term-input::placeholder{color:rgba(223,255,232,.4)}
+.codepanel{width:420px;border-left:1px solid rgba(255,255,255,.03);background:linear-gradient(180deg,#061215,#071319);color:#c1d1d9;padding:16px;overflow:auto}
+.codepanel .header{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.small{font-size:12px;color:var(--muted);margin-top:4px}
+.code{background:linear-gradient(180deg,#021114,#041319);padding:16px;border-radius:10px;font-size:13px;white-space:pre;overflow:auto;max-height:640px;border:1px solid rgba(255,255,255,.03);color:#e8e3d5;font-family:'Fira Code', ui-monospace, SFMono-Regular, 'Courier New', monospace;line-height:1.45}
+
+/* Lightweight token colors - subtle gold / light yellow accents */
+.tk-keyword{color:#f7e9b2;font-weight:600}
+.tk-type{color:#e4c77a}
+.tk-string{color:#b6eec2}
+.tk-number{color:#f3d6a6}
+.tk-comment{color:#718277;font-style:italic}
+
+/* Make sure the pre preserves spacing exactly */
+.code,.code *{white-space:pre!important}
+
+/* Slight inset to mimic a nicely styled code panel */
+.code{box-shadow:inset 0 1px 0 rgba(255,255,255,0.02), 0 6px 14px rgba(0,0,0,0.35)}
+
+/* Locked panel appearance */
+#sourcePlaceholder{background:transparent;border-radius:8px;padding:6px}
+.footer{padding:12px 22px;color:var(--muted);font-size:13px}
+.ok{color:var(--accent)}
+.hidden{display:none}
+/* Scrollbars */
+.terminal::-webkit-scrollbar, .code::-webkit-scrollbar, .codepanel::-webkit-scrollbar{width:10px;height:10px}
+.terminal::-webkit-scrollbar-thumb, .code::-webkit-scrollbar-thumb{background: linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.02)); border-radius:8px}
+/* Responsive */
+@media (max-width:920px){
+  .content{flex-direction:column}
+  .codepanel{width:100%;border-left:none;border-top:1px solid rgba(255,255,255,.03)}
+}
+/* Subtle focus ring */
+.btn:focus, .term-input:focus{box-shadow:0 4px 20px rgba(33,208,122,0.06);outline:none}
+/* Polished startup visual */
+.term-output .welcome{color:#9fe6b4;font-weight:600;margin-bottom:8px}

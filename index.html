@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FSAD - Symbols Art Drawer (Demo)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <div class="window">
+      <div class="chrome">
+        <div class="dots"><div class="dot d1"></div><div class="dot d2"></div><div class="dot d3"></div></div>
+        <div class="title">FSAD — Demo</div>
+        <div class="controls" style="margin-left:auto">
+          <button id="restart" class="btn">Reload</button>
+        </div>
+      </div>
+      <div class="content">
+        <div class="drawer">
+          <aside class="drawer-sidebar">
+            <div class="sidebar-header">
+              <h2>FSAD — Symbols Art Drawer <span id="artCount" class="count">0 items</span></h2>
+              <div class="sidebar-sub">Choose something to draw</div>
+            </div>
+            <div class="sidebar-controls">
+              <input id="search" class="search" placeholder="Search art (e.g., triusiuka)" />
+              <div class="side-btns">
+                <button id="showAll" class="btn">Show All</button>
+                <button id="downloadAll" class="btn">Download All</button>
+              </div>
+            </div>
+            <ul id="artList" class="art-list"></ul>
+          </aside>
+          <main class="drawer-main">
+            <div class="art-header">
+              <div class="art-title" id="artTitle">Select an item</div>
+              <div class="art-actions">
+                <label class="lbl">Font: <input id="fontSize" type="range" min="12" max="22" value="14" /></label>
+                <button id="copyBtn" class="btn">Copy</button>
+                <button id="downloadBtn" class="btn">Download</button>
+              </div>
+            </div>
+            <div class="art-body">
+              <pre id="artArea" class="ascii-box">No art selected.</pre>
+            </div>
+          </main>
+        </div>
+      </div>
+      <div class="footer">Program auto-starts once and then stops; refresh to run again. No external terminals or prompts are shown. ✅</div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

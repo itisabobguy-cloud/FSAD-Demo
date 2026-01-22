@@ -1,0 +1,10 @@
+{
+  "name": "paswordismine-demo",
+  "version": "1.0.0",
+  "description": "Local static server for the Pasword.cs browser demo",
+  "scripts": {
+    "start": "node serve.js"
+  },
+  "author": "",
+  "license": "MIT"
+}
